@@ -1,0 +1,84 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin: 0;
+}
+
+.container {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 0;
+    color: #2b6cb0;
+}
+
+.controls, .upload-box {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+select, input[type="text"], input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #cbd5e0;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+#preview {
+    max-width: 100%;
+    max-height: 250px;
+    margin-top: 10px;
+    border-radius: 8px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #3182ce;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #2b6cb0;
+}
+
+#loading {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #3182ce;
+}
+
+.result-box {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #ebf8ff;
+    border-left: 4px solid #3182ce;
+    border-radius: 8px;
+    text-align: left;
+    white-space: pre-wrap; /* Сохраняет переносы строк в ответе */
+    line-height: 1.5;
+}

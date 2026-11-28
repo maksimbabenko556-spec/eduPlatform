@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Умный Помогатор</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 Умный Помогатор</h1>
+        <p>Загрузи фото задания, и я помогу его решить или перевести!</p>
+
+        <!-- Выбор режима работы -->
+        <div class="controls">
+            <label for="taskType">Что нужно сделать?</label>
+            <select id="taskType">
+                <option value="solve">Решить пример / задачу с объяснением</option>
+                <option value="translate_ru_en">Перевести текст с фото (Русский ➔ Английский)</option>
+                <option value="translate_en_ru">Перевести текст с фото (Английский ➔ Русский)</option>
+                <option value="explain">Просто объяснить, что на фото</option>
+            </select>
+        </div>
+
+        <!-- Загрузка изображения -->
+        <div class="upload-box">
+            <input type="file" id="imageInput" accept="image/*">
+            <img id="preview" src="" alt="Предпросмотр фото" style="display: none;">
+        </div>
+
+        <!-- Дополнительный текстовый вопрос (необязательно) -->
+        <input type="text" id="extraPrompt" placeholder="Дополнительный вопрос (необязательно)...">
+
+        <button id="solveBtn">Помочь!</button>
+
+        <!-- Блок с ответом -->
+        <div id="loading" style="display: none;">Думаю над заданием... ⏳</div>
+        <div id="resultBox" class="result-box" style="display: none;">
+            <h3>Ответ:</h3>
+            <div id="resultText"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
