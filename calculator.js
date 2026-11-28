@@ -1,0 +1,3 @@
+function calculator() {
+  // Логика калькулятора
+}
