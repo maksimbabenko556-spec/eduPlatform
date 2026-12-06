@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Главная — Книга рецептов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🍳 Вкусный Мир</div>
+    <nav class="nav-buttons">
+      <button id="btn-recipes" class="nav-btn active">📖 Рецепты</button>
+      <button id="btn-cart" class="nav-btn">🛒 Корзина (<span id="cart-count">0</span>)</button>
+    </nav>
+    <div class="user-info">
+      <span id="user-name">Участник</span>
+      <button id="logout-btn" class="logout-btn">Выйти</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- РАЗДЕЛ: РЕЦЕПТЫ -->
+    <section id="recipes-section">
+      <div class="top-bar">
+        <h1>Лента рецептов</h1>
+        <button id="open-add-modal" class="primary-btn">+ Предложить рецепт</button>
+      </div>
+
+      <!-- Форма добавления своего рецепта (скрыта по умолчанию) -->
+      <div id="add-recipe-box" class="add-box hidden">
+        <h3>Новый рецепт</h3>
+        <form id="recipe-form">
+          <input type="text" id="rec-title" placeholder="Название блюда (например, Борщ)" required>
+          <textarea id="rec-ingredients" placeholder="Ингредиенты (через запятую)" rows="3" required></textarea>
+          <textarea id="rec-steps" placeholder="Краткое описание приготовления" rows="3" required></textarea>
+          <div class="form-actions">
+            <button type="submit" class="primary-btn">Отправить модератору</button>
+            <button type="button" id="cancel-add" class="secondary-btn">Отмена</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="approved">✅ Одобренные (На главной)</button>
+        <button class="filter-btn" data-filter="my">👤 Все мои рецепты (со статусом)</button>
+      </div>
+
+      <div id="recipes-grid" class="recipes-grid"></div>
+    </section>
+
+    <!-- РАЗДЕЛ: КОРЗИНА -->
+    <section id="cart-section" class="hidden">
+      <h1>🛒 Моя корзина рецептов</h1>
+      <p class="subtitle">Рецепты, которые вы сохранили для готовки</p>
+      <div id="cart-grid" class="recipes-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

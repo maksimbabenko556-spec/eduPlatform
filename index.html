@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация — Книга рецептов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="auth-container">
+    <h2 id="form-title">Регистрация участника</h2>
+    
+    <form id="auth-form">
+      <div class="input-group" id="name-group">
+        <label for="username">Имя или никнейм</label>
+        <input type="text" id="username" placeholder="Например, Шеф Иван" required>
+      </div>
+
+      <div class="input-group">
+        <label for="email">Электронная почта</label>
+        <input type="email" id="email" placeholder="ivan@example.com" required>
+      </div>
+
+      <div class="input-group">
+        <label for="password">Пароль</label>
+        <input type="password" id="password" placeholder="Минимум 6 символов" minlength="6" required>
+      </div>
+
+      <button type="submit" id="submit-btn">Зарегистрироваться</button>
+    </form>
+
+    <p id="message" class="message"></p>
+
+    <p class="toggle-text">
+      <span id="toggle-question">Уже есть аккаунт?</span>
+      <a href="#" id="toggle-link">Войти</a>
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
