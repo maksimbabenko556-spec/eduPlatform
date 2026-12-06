@@ -1,3 +1,0 @@
-function calculator() {
-  // Логика калькулятора
-}
